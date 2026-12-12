@@ -1,0 +1,8 @@
+{
+  "scope": "按标签读取连续 PEM 块，返回首个完整块和下一位置。校验标签配对及规范 Base64，不包含密钥解密。",
+  "domain": "四个标签的开闭组合及 Base64 尾部错误。",
+  "mutant": [
+    "            if trim(row) != end[..] || data.len == 0 { return -1; }",
+    "            if trim(row) == end[..] || data.len == 0 { return -1; }"
+  ]
+}
